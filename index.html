@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <title>Kodebeskyttet side</title>
+</head>
+<body>
+    <h2>Indtast din 4-cifrede kode</h2>
+
+    <input type="password" id="kode" maxlength="4">
+    <button id="knap">Åbn</button>
+
+    <script>
+        document.getElementById("knap").addEventListener("click", function () {
+            const kode = document.getElementById("kode").value;
+
+            if (kode === "3548") {
+                window.location.href = "https://escape-cph.dk/";
+            } else {
+                alert("Forkert kode");
+            }
+        });
+    </script>
+</body>
+</html>
